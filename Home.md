@@ -7,7 +7,9 @@ Batch is a weakly-typed, dynamic runtime shell scripting language for the Window
 
 An example of the concise way Batch writes some text to a file might be the following example, which writes *hello world* to a new file called *text.txt*:
 
-    echo hello world >text.txt
+```batch
+echo hello world >text.txt
+```
 
 Beyond system manipulation, the language is extremely limited and often needs unusual roundabout methods to accomplish simple tasks. For example, to compute the length of a string, one might write the following unusual code:
 
