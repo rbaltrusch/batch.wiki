@@ -8,15 +8,15 @@ Batch is a weakly-typed, dynamic runtime shell scripting language for the Window
 An example of the concise way Batch writes some text to a file might be the following example, which writes *hello world* to a new file called *text.txt*:
 
 ```batch
-echo hello world >text.txt
+echo hello world>text.txt
 ```
 
 Beyond system manipulation, the language is extremely limited and often needs unusual roundabout methods to accomplish simple tasks. For example, to compute the length of a string, one might write the following unusual code:
 
 ```batch
 set "string=hello world"
-echo %string% >temp.txt
-for /f %%f in ("temp.txt") do ( set /a length=%%~zf - 3 )
+echo %string%>temp.txt
+for /f %%f in ("temp.txt") do ( set /a length=%%~zf - 2 )
 del temp.txt
 echo length of string is %length%
 ```
