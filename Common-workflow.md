@@ -100,3 +100,13 @@ One may also filter the list of currently declared variables by specifying a fil
 ```batch
 set USER
 ```
+
+## More details
+
+Any additional details are available directly in the command window using the *help* function on the various commands explained, as below:
+```batch
+help cd
+help dir
+help echo
+help set
+```
