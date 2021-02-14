@@ -25,6 +25,11 @@ Note that the directory specified may be a path relative to the current director
 cd /d "directory"
 ```
 
+Two special relative directory strings are . and .., which stand for the current and parent directory, respectively. For example, the following command changes the current directory to its parent directory:
+```batch
+cd ..
+```
+
 
 ## dir
 
@@ -70,6 +75,7 @@ Note that the redirection operator ( > ) overwrites any previous contents of the
 ```batch
 echo hello again>>hello.txt
 ```
+
 
 ## set
 
