@@ -20,5 +20,6 @@ for /f %%f in ("temp.txt") do ( set /a length=%%~zf - 3 )
 del temp.txt
 echo length of string is %length%
 ```
+A detailed description of the code snippet above can be found [here](https://github.com/rbaltrusch/batch/wiki/Example:-String-length)
 
-That being said, anyone coming to this page should already have found that batch scripting is a very helpful tool on Windows systems for developers, which may help speed up repetitive tasks significantly, or simply ease one's traversal through the command line to access various other utilities, such as git and pip.
+With this short overview of the good and the bad, batch scripting establishes itself as a very helpful tool on Windows systems for developers, which may help speed up repetitive tasks significantly, or simply ease one's traversal through the command line to access various other utilities, such as git and pip. Functionality beyond this rarely lends itself well to the Batch language.
