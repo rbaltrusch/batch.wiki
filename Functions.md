@@ -32,7 +32,7 @@ setlocal
     echo %my_var%
 endlocal
 
-::the local variable cannot be accessed anymore
+::the content of the local variable cannot be accessed anymore
 echo %my_var%
 
 exit /b
