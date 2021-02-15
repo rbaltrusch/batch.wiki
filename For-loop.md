@@ -50,7 +50,7 @@ The example below lists all variables and their contents of the current scope by
 ```batch
 for /f "tokens=1,2 delims==" %%a in ('set') do (echo %%a is equal to %%b)
 ```
-Note that we have not declared the loop variable %%b explicitly anywhere. Instead, the for-loop creates a new variable, in alphabetic order starting from the loop variable specified (in this case %%a) for each of the tokens specified. If we had specified *tokens=1,2,3*, we could have accessed th tokens using %%a, %%b and %%c.
+Note that we have not declared the loop variable %%b explicitly anywhere. Instead, the for-loop creates a new variable, in alphabetic order starting from the loop variable specified (in this case %%a) for each of the tokens specified. If we had specified *tokens=1,2,3*, we could have accessed the tokens using %%a, %%b and %%c.
 
 
 ## For /L
