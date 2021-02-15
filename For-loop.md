@@ -41,6 +41,7 @@ for /f "tokens=2 delims=;" %%w in ( "hello;goodbye" ) do ( echo %%w )
 ### Looping through file contents
 
 The same rules apply to looping through file contents as have been described for looping through a string, with the exception of the slightly different syntax in the for loop, as already touched on above:
+
     for /f %%f in ( file.txt ) do ( ... )
 
 ### Looping through command output
