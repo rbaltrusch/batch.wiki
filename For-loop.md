@@ -2,6 +2,17 @@
 
 In Batch, the for-loop is one of the most powerful tools the language provides. It gives basic, as well as extended functionality, looping through lists, number ranges, file contents, directories, strings and output of commands.
 
+## The basic for
+
+The basic for loop may be used to loop through the elements of a list in a for:each loop fashion. The example below loops through a list containing the number 1, 2, and 3, stores each extracted element under the loop variable %%n and then outputs it to the console:
+```batch
+for %%n in (1,2,3) do (echo %%n)
+```
+
+The elements of the list may be delimited using spaces, commas or semicolons.
+
+Note that the loop variable in batchfiles needs to be defined using %%a syntax, while a for-loop written directly in the command line needs to be defined as %a.
+
 ## For /F
 
 Particularly the for loop with the /f switch is very powerful and will often be needed when writing any kind of real-life Batch.
