@@ -26,7 +26,7 @@ It comes in three variants (**take note of the quotes used in the brackets!**):
 
 The /f switch for-loop has extra options that specify how the for loop will handle the contents that are being passed to it, regardless of whether we are looping through a file, a string, or command output.
 
-Although there are [more options](https://github.com/rbaltrusch/batch/wiki/For-loop/#more-information), we will focus on *token* and *delim*.
+Although there are [more options](https://github.com/rbaltrusch/batch/wiki/For-loop/#more-information), we will focus on *tokens* and *delims*.
 
 The for loop processes the content that it receives and breaks it up into tokens using the specified delimiters (if none are provided, it uses the default delimiters, which include a space and line break). By default, only the first token of each line of content is returned. For example, the example below loops through the string *"hello;goodbye"* and specifies the delimiter as a semicolon. As only the first token is extracted, the for loop variable is set to the string *hello*:
 ```batch
