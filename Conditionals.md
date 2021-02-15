@@ -21,7 +21,7 @@ IF EXIST myfile.txt (
 ```
 Note that parentheses are required when the if-clause is followed by an else-clause.
 
-## Brackets
+## Parentheses
 
 As with the [for loop](https://github.com/rbaltrusch/batch/wiki/For-loop), if the if-statement only contains a single statement and is not followed by an else clause, the parentheses may be omitted (although this should be avoided). The example below prints out the string *success!* to the console if the ERRORLEVEL is greater or equal to 1:
 ```batch
