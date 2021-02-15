@@ -22,7 +22,7 @@ It comes in three variants (**take note of the quotes used in the brackets!**):
 1) *for /f %%f in ( "this is my string" ) do ( ... )*: Loops through string
 1) *for /f %%f in ( 'command' ) do ( ... )*: Loops through outputs of command
 
-## Tokens and delims
+### Tokens and delims
 
 The /f switch for-loop has extra options that specify how the for loop will handle the contents that are being passed to it, regardless of whether we are looping through a file, a string, or command output.
 
