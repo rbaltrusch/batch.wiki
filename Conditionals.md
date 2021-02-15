@@ -19,11 +19,11 @@ IF EXIST myfile.txt (
     echo The file does not exist!
 )
 ```
-Note that brackets are required when the if-clause is followed by an else-clause.
+Note that parentheses are required when the if-clause is followed by an else-clause.
 
 ## Brackets
 
-As with the [for loop](https://github.com/rbaltrusch/batch/wiki/For-loop), if the if-statement only contains a single statement and is not followed by an else clause, the brackets may be omitted (although this should be avoided). The example below prints out the string *success!* to the console if the ERRORLEVEL is greater or equal to 1:
+As with the [for loop](https://github.com/rbaltrusch/batch/wiki/For-loop), if the if-statement only contains a single statement and is not followed by an else clause, the parentheses may be omitted (although this should be avoided). The example below prints out the string *success!* to the console if the ERRORLEVEL is greater or equal to 1:
 ```batch
 if ERRORLEVEL 1 echo success!
 ```
