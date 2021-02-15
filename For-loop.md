@@ -70,7 +70,7 @@ The /R switch allows recursively looping through the folders and subfolders unde
 ```batch
 for /r %%d in ( . ) do (echo %%d)
 ```
-Note that the example above only showcases the use of the /R switch, the same functionality in this case could have been achieved by using *dir /s*.
+Note that the example above only showcases one use of the /R switch, the same functionality in this case could have been achieved by using *dir /s*.
 
 ## More information
 
