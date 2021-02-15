@@ -39,7 +39,7 @@ The following logical operators are available in Batch:
 - LEQ (less than or equal)
 - GEQ (greater than or equal)
 
-Conditional statements can be negated with an initial *NOT*, as in the following example:
+Conditional statements can be negated with an initial *NOT*, as in the following example, in which we output a warning to the console if the ERRORLEVEL variable is not equal to 0:
 ```batch
 if not "%ERRORLEVEL%" == "0" (
     echo A problem might have occured!
