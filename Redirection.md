@@ -1,6 +1,6 @@
 # Redirection
 
-It is possible in batch to redirect output of commands to files or other commands, as well as redirect content of a file to a command or chain commands if an error occured or did not occur.
+It is possible in batch to redirect output of commands to files or other commands, as well as redirect content of a file to a command or chain commands depending on if an error occured.
 
 ## Output redirection
 
