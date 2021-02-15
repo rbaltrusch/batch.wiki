@@ -3,7 +3,7 @@
 This wiki documents common batch workflows, both for scripting in the shell and batchfiles, by detailing the most important features of the batch language, as well as some intricacies of the language which are important to keep in mind.
 
 ## What is Batch?
-Batch is a weakly-typed, dynamic runtime shell scripting language for the Windows command-line (shell). It contains tools to list and manipulate file and folder contents and makes it easy to access or change Windows environment, such as the path or other system information.
+Batch is a weakly-typed, case-insensitive, dynamic runtime shell scripting language for the Windows command-line (shell). It contains tools to list and manipulate file and folder contents and makes it easy to access or change Windows environment, such as the path or other system information.
 
 An example of the concise way Batch writes some text to a file might be the following example, which writes *hello world* to a new file called *text.txt*:
 
