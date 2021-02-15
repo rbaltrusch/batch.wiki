@@ -2,7 +2,7 @@
 
 ## If
 
-Batch supports *IF* statements, with an optional *ELSE* clause, to handle conditional logic. The following example checks if the first input argument is *"help"* and outputs the help section if it does:
+Batch supports *IF* statements, with an optional *ELSE* clause, to handle conditional logic. The following example checks if the first input argument equals the string *"help"* and outputs the help section if it does:
 ```batch
 if "%~1" == "help" (
     echo Welcome to the help section!
