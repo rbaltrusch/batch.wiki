@@ -32,7 +32,7 @@ set /p filetext= <my_file.txt
 
 Other command redirection operators (also called pipes) include:
 - command1 | command2 (pass the output of command1 to command2)
-- command1 & command2 (run command1, then command2)
+- command1 & command2 (run command1, then command2) (An example can be found [here](https://github.com/rbaltrusch/batch/wiki/Functions/#return-value).)
 - command1 && command2 (run command1, then command2 if no errors occured)
 - command1 || command2 (run command1, then command2 if errors occured)
 
