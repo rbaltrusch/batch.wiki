@@ -11,7 +11,7 @@ for %%n in (1,2,3) do (echo %%n)
 
 The elements of the list may be delimited using spaces, commas or semicolons.
 
-Note that the loop variable in batchfiles needs to be defined using %%a syntax, while a for-loop written directly in the command line needs to be defined as %a.
+Note that the loop variable in batchfiles needs to be defined using %%a syntax, while a for-loop written directly in the command line needs to be defined using %a syntax.
 
 ## For /F
 
