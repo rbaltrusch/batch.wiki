@@ -11,7 +11,7 @@ if "%~1" == "help" (
 
 ## If-Else
 
-The following example checks if a file exists and outputs it to the console if it exists, otherwise an error message:
+The following example checks if a file exists and outputs it to the console if it exists, otherwise outputting an error message:
 ```batch
 IF EXIST myfile.txt (
     type myfile.txt
